@@ -1,0 +1,33 @@
+name = "melissen_four_lean"
+version = "0.1.0"
+keywords = ["math"]
+defaultTargets = ["MelissenFour"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+warningAsError = true
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "d13f23b723b8a846827a245b89c10fc7d3f11612"
+
+[[require]]
+name = "malfatti"
+git = "https://github.com/bence-hervay/malfatti"
+rev = "30eb1dcb9c8e720dace16f857a967b0f4d967ed0"
+subDir = "lean"
+
+[[lean_lib]]
+name = "G4Proof"
+srcDir = "Proof"
+roots = ["Statement", "G4CellSeparation", "G4CellCuts", "G4KiteWeights", "G4InitialKites", "G4Incircle", "G4KiteArcs", "G4CornerMaximum", "G4KiteBands", "G4KiteResplit", "G4ResidualCells", "G4Comparison", "G4SideGap", "G4CellCoordinates", "G4ActualSideGap", "G4NextAngular", "G4ActualShape", "G4ThirdStep", "G4CellReplacement", "G4FourthDistinct", "G4FourthSame", "G4FourthStep", "Bridge", "G4FiniteChoice", "G4FourValue", "HervayAdapter", "G4CornerAngleInterface", "G4HervayValue"]
+
+[[lean_lib]]
+name = "MelissenFour"
+
+[[lean_lib]]
+name = "Audit"

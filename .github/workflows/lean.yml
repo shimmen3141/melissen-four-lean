@@ -1,0 +1,30 @@
+name: Lean proof
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      # actions/checkout, pinned by commit.
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - name: Fetch and verify Lean 4.34.1
+        shell: bash
+        run: |
+          archive="$RUNNER_TEMP/lean-4.34.1-linux.tar.zst"
+          url="https://github.com/leanprover/lean4/releases/download/v4.34.1/lean-4.34.1-linux.tar.zst"
+          curl --fail --location --retry 3 --output "$archive" "$url"
+          printf '%s  %s\n' \
+            47bf4bbd78f70c2e9670598ab7124d92b6efb7330ff33e5fbb4030f6fd72e4e4 \
+            "$archive" | sha256sum -c -
+          tar --zstd -xf "$archive" -C "$RUNNER_TEMP"
+          printf '%s\n' "$RUNNER_TEMP/lean-4.34.1-linux/bin" >> "$GITHUB_PATH"
+      - name: Compile and check theorem and axioms
+        shell: bash
+        env:
+          LEAN_NUM_THREADS: '4'
+        run: bash scripts/check.sh

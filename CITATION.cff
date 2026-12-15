@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite it as below and credit Bence Hervay's pinned upstream upper-bound proof."
+type: software
+title: "Four-disc sequential greedy optimality in Lean"
+authors:
+  - given-names: Yuki
+    family-names: Shimmen
+repository-code: "https://github.com/shimmen3141/melissen-four-lean"
+version: 0.1.0
+license: Apache-2.0
