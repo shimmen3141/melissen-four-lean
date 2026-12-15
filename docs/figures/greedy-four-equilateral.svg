@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="452" viewBox="0 0 720 452"
+     role="img" aria-labelledby="title desc">
+  <title id="title">Four largest-first discs in an equilateral triangle</title>
+  <desc id="desc">Place the central incircle first. Three equal discs fit toward the vertices and touch the incircle. Their labels 2, 3, and 4 show one possible order among tied choices.</desc>
+  <rect width="720" height="452" rx="20" fill="#f5f8fc"/>
+  <polygon id="triangle" points="360,34 138.297497,418 581.702503,418" fill="#ffffff" stroke="#273c53"
+           stroke-width="3" stroke-linejoin="round"/>
+  <g>
+    <circle id="disc-1" cx="360" cy="290" r="128" fill="#dcecff" stroke="#235684" stroke-width="2.5"/>
+    <circle id="disc-2" cx="360" cy="119.333333" r="42.666667" fill="#fff1d8" stroke="#945326" stroke-width="2.5"/>
+    <circle id="disc-3" cx="212.198331" cy="375.333333" r="42.666667" fill="#fff1d8" stroke="#945326" stroke-width="2.5"/>
+    <circle id="disc-4" cx="507.801669" cy="375.333333" r="42.666667" fill="#fff1d8" stroke="#945326" stroke-width="2.5"/>
+  </g>
+  <g text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, system-ui, sans-serif" font-weight="600">
+    <text x="360" y="290" fill="#173451" font-size="50">1</text>
+    <text x="360" y="119.333333" fill="#65340f" font-size="27">2</text>
+    <text x="212.198331" y="375.333333" fill="#65340f" font-size="27">3</text>
+    <text x="507.801669" y="375.333333" fill="#65340f" font-size="27">4</text>
+  </g>
+</svg>

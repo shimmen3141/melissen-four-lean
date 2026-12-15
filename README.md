@@ -1,8 +1,14 @@
 # Four-disc sequential greedy optimality in Lean
 
+**English** · [日本語](README.ja.md)
+
 This Lean 4 project checks a precise version of the four-disc case of Melissen's conjecture. In any nondegenerate Euclidean triangle, place a largest feasible disc in the remaining space, starting from the empty triangle. **Every choice in a tie can continue to four discs, and every such four-disc packing has maximum total area.** Discs have positive radii, may touch, and must have disjoint interiors.
 
 This project is not a claim of priority for the four-disc mathematical result. The upper bound for all four-disc packings is [Bence Hervay's formal proof](https://github.com/bence-hervay/malfatti/tree/30eb1dcb9c8e720dace16f857a967b0f4d967ed0). The part formalized here identifies its fixed corner-chain value with the value of the actual sequential rule, including all ties and continuation. Hervay's pinned documentation already describes a paper argument for the relationship between the two; see [Scope and provenance](docs/PROOF.md#scope-and-provenance). Nothing here proves optimality for five discs or more.
+
+![An equilateral triangle with one central disc of radius 1 labelled 1 and three separate corner discs of radius 1/3 labelled 2, 3, and 4.](docs/figures/greedy-four-equilateral.svg)
+
+*Example in an equilateral triangle: the incircle comes first. Discs 2–4 have equal radii; their labels show one possible order.*
 
 ## Read the proof
 
