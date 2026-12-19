@@ -1,8 +1,8 @@
-# Four-disc sequential greedy optimality in Lean
+# Melissen’s conjecture for four discs in Lean 4
 
 **English** · [日本語](README.ja.md)
 
-This Lean 4 project checks a precise version of the four-disc case of Melissen's conjecture. In any nondegenerate Euclidean triangle, place a largest feasible disc in the remaining space, starting from the empty triangle. **Every choice in a tie can continue to four discs, and every such four-disc packing has maximum total area.** Discs have positive radii, may touch, and must have disjoint interiors.
+**Melissen's conjecture** concerns the area-maximization version of the **Malfatti problem**: does repeatedly placing a largest feasible disc maximize the total area of a packing of a given size? For four discs, this Lean 4 project formalizes the link between that sequential rule and Bence Hervay’s previously proved upper bound. In any nondegenerate Euclidean triangle, place a largest feasible disc in the remaining space, starting from the empty triangle. **Every choice in a tie can continue to four discs, and every such four-disc packing has maximum total area.** Discs have positive radii, may touch, and must have disjoint interiors.
 
 This project is not a claim of priority for the four-disc mathematical result. The upper bound for all four-disc packings is [Bence Hervay's formal proof](https://github.com/bence-hervay/malfatti/tree/30eb1dcb9c8e720dace16f857a967b0f4d967ed0). The part formalized here identifies its fixed corner-chain value with the value of the actual sequential rule, including all ties and continuation. Hervay's pinned documentation already describes a paper argument for the relationship between the two; see [Scope and provenance](docs/PROOF.md#scope-and-provenance). Nothing here proves optimality for five discs or more.
 
